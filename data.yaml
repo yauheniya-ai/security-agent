@@ -1,0 +1,12 @@
+train: ./data/train/images
+val: ./data/valid/images
+
+nc: 1
+names: ['uav']
+
+roboflow:
+  workspace: dronedetection-jkeyg
+  project: uav-detection-zlcin-1wcbm
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dronedetection-jkeyg/uav-detection-zlcin-1wcbm/dataset/1
